@@ -34,7 +34,7 @@ from tqdm import tqdm
 warnings.filterwarnings("ignore", category=UserWarning)
 
 SEED = 39
-_DEFAULT_CSV = Path("/Users/4c/Desktop/GHQ/data/loto7hh_4584_k23.csv")
+_DEFAULT_CSV = Path("/data/loto7hh_4584_k23.csv")
 _DEFAULT_OUT = Path(__file__).resolve().parent / "QCBM_qc25_7_v2_out"
 
 # kao u polaznom skriptu
@@ -211,7 +211,7 @@ def main() -> None:
     n_tail = args.n_tail if args.n_tail is not None else n_rows
     n_tail = max(1, min(n_tail, n_rows))
 
-    _ = map_to_indexed_range(data, min_val, max_val)  # validacija opsega kao u polaznom
+    _ = map_to_indexed_range(data, min_val, max_val)  # validacija opsega
 
     print()
     print(f"Učitano kombinacija: {n_rows}, pozicija: 7 (5 u kolu + 2 izvedene)")
@@ -323,20 +323,20 @@ It will be removed in Qiskit 3.0. Use the function qiskit.circuit.library.n_loca
 QCBM trening: 100%|█| 4584/4584 [00:00<
 
 === Predviđena sledeća kombinacija (7) ===
-Kombinacija: [12, 4, 16, 20, 13, 38, 11] (p=0.0463)
+Kombinacija: [12, x, 16, y, 13, z, 11] (p=0.0463)
 
 Broj različitih ishoda u distribuciji: 25604
 Top 5 najverovatnijih:
-  [12, 4, 16, 20, 13, 38, 11], p=0.0463
-  [12, 4, 8, 20, 13, 30, 28], p=0.0292
-  [4, 4, 16, 20, 13, 30, 28], p=0.0225
-  [12, 4, 16, 20, 14, 6, 13], p=0.0179
-  [12, 4, 16, 20, 28, 21, 9], p=0.0154
+  [12, x, 16, y, 13, z, 11], p=0.0463
+  [12, 4, x, y, z, 30, 28], p=0.0292
+  [4, x, y, z, 13, 30, 28], p=0.0225
+  [12, 4, z, x, y, 6, 13], p=0.0179
+  [12, 4, x, y, z, 21, 9], p=0.0154
 
 
 
-Kombinacija: [12, 4, 8, 20, 13, 30, 28] (p=0.2046)
-Kombinacija: [12, 4, 8, 20, 13, 30, 28] (p=0.2047)
+Kombinacija: [12, x, 8, y, 13, z, 28] (p=0.2046)
+Kombinacija: [12, x, 8, y, 13, z, 28] (p=0.2047)
 
 """
 
