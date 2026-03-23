@@ -17,5 +17,5 @@ https://www.lotoss.info
 ABBREVIATED LOTTO SYSTEMS
 
 
-svih 4586 izvlacenja
+svih 4584 izvlacenja
 30.07.1985.- 20.03.2026.
